@@ -1,11 +1,12 @@
 import { Route, Routes, BrowserRouter } from "react-router-dom";
+import Home from "./pages/Home";
 
 function Router() {
     return (
         <>
             <BrowserRouter>
                 <Routes>
-                    <Route />
+                    <Route path="/" element={<Home />}/>
                 </Routes>
             </BrowserRouter>
         </>
