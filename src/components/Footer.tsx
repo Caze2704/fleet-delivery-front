@@ -1,8 +1,10 @@
+import './Footer.css'
+
 function Footer() {
     return (
-        <div>
-            <small>&copy;Fleet Delivery 2026</small>
-        </div>
+        <footer>
+            <small> &copy;Fleet-delivery 2026</small>
+        </footer>
     )
 }
 
