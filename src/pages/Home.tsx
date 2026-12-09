@@ -4,6 +4,7 @@ import type { Delivery } from "../types/Delivery"
 import { api } from "../service/api";
 import { Link } from "react-router-dom";
 import Footer from "../components/Footer";
+import './Home.css'
 
 function Home() {
 
@@ -37,15 +38,17 @@ function Home() {
         <>
             <Header title="Bem-vindo ao Fleet Delivery!"/>
 
-            <h2>Entregas:</h2>
-            <ul>
-                {deliveries.map(delivery => (
-                    <li key={delivery.id}>
-                        Destino: {delivery.destination[0]}, {delivery.destination[1]} - status: {delivery.status} <br></br>
-                        <Link to="#">Acessar entrega</Link>
-                    </li>
-                ))}
-            </ul>
+            <main className="home-container">
+                <h2>Entregas:</h2>
+                <ul>
+                    {deliveries.map(delivery => (
+                        <li key={delivery.id}>
+                            Destino: {delivery.destination[0]}, {delivery.destination[1]} - status: {delivery.status} <br></br>
+                            <Link to={delivery.id}>Acessar entrega</Link>
+                        </li>
+                    ))}
+                </ul>
+            </main>
 
             <Footer />
         </>
