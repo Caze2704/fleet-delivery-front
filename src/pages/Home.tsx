@@ -38,7 +38,7 @@ function Home() {
             <Header title="Fleet Delivery"/>
 
             <main className="home-container">
-                <h2>Entregas:</h2>
+                <h2>Entregas</h2>
                 {deliveries.length === 0 ? (
                     <p>Nenhuma entrega cadastrada.</p>
                 ): (

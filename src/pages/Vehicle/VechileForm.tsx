@@ -4,6 +4,8 @@ import Footer from "../../components/Footer";
 import type { CreateVehicleDTO } from "../../types/Vehicle";
 import { api } from "../../service/api";
 import axios from "axios";
+import './VehicleForm.css'
+import Header from "../../components/header";
 
 const initialFormState = {
     license_plate: "",
@@ -67,6 +69,10 @@ function VehicleForm(props: Props) {
 
     return (
         <>
+        <Header title="Fleet Delivery"/>
+            
+        <main className="vehicle-form-section">
+
             <section>
                 <form onSubmit={handleSubmit}>
                     <fieldset>
@@ -93,7 +99,8 @@ function VehicleForm(props: Props) {
                             </label>
                         </div>
 
-                        <div>
+                        <div className="coords-row">
+                            <div>
                             <label>Latitude:
                                 <input type="number" name="latitude" step="any" value={formData.latitude} onChange={handleChange}/>
                             </label>
@@ -104,9 +111,10 @@ function VehicleForm(props: Props) {
                                 <input type="number" name="longitude" step="any" value={formData.longitude} onChange={handleChange}/>
                             </label>
                         </div>
+                        </div>
 
                         {error && <p role="alert">{error}</p>}
-                        {success && <p>{success}</p>}
+                        {success && <p className="success-msg">{success}</p>}
 
                         <button type="submit" disabled={loading}>
                         {loading ? "Cadastrando..." : "Cadastrar"}
@@ -114,8 +122,9 @@ function VehicleForm(props: Props) {
                     </fieldset>
                 </form>
             </section>
+        </main>
 
-            <Footer />
+        <Footer />
         </>
     )
 }
