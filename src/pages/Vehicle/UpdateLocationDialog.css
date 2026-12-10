@@ -1,0 +1,107 @@
+.location-dialog {
+  margin: auto;
+  width: 90%;
+  max-width: 420px;
+  padding: 0;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background-color: #ffffff;
+  color: #1e293b;
+  box-shadow: 0 20px 35px rgba(15, 23, 42, 0.2);
+}
+
+.location-dialog::backdrop {
+  background-color: rgba(15, 23, 42, 0.55);
+  backdrop-filter: blur(4px);
+}
+
+.location-dialog form {
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.location-dialog h3 {
+  font-size: 1.25rem;
+  color: #0369a1;
+  margin-bottom: 0.25rem;
+}
+
+.location-dialog label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #334155;
+}
+
+.location-dialog input {
+  width: 100%;
+  padding: 0.65rem 0.85rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  color: #0f172a;
+  background-color: #f8fafc;
+  transition: border-color 0.2s, box-shadow 0.2s, background-color 0.2s;
+}
+
+.location-dialog input:focus {
+  outline: none;
+  border-color: #0284c7;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.15);
+}
+
+.location-dialog p[role="alert"] {
+  background-color: #fee2e2;
+  color: #b91c1c;
+  padding: 0.65rem 0.85rem;
+  border-radius: 8px;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+/* Container dos botões Cancelar e Salvar */
+.location-dialog form > div {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+.location-dialog button {
+  padding: 0.65rem 1.1rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+.location-dialog button[type="button"] {
+  background-color: #f1f5f9;
+  color: #475569;
+  border: 1px solid #cbd5e1;
+}
+
+.location-dialog button[type="button"]:hover {
+  background-color: #e2e8f0;
+}
+
+.location-dialog button[type="submit"] {
+  background-color: #0284c7;
+  color: #ffffff;
+  border: none;
+}
+
+.location-dialog button[type="submit"]:hover:not(:disabled) {
+  background-color: #0369a1;
+}
+
+.location-dialog button[type="submit"]:disabled {
+  background-color: #94a3b8;
+  cursor: not-allowed;
+}

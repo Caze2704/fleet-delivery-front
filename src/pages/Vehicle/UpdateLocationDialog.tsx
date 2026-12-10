@@ -2,6 +2,7 @@ import { useState, useEffect, useRef } from "react";
 import axios from "axios";
 import type { Vehicle } from "../../types/Vehicle";
 import { api } from "../../service/api";
+import './UpdateLocationDialog.css';
 
 interface UpdateLocationDialogProps {
   vehicle: Vehicle;
@@ -61,7 +62,7 @@ export function UpdateLocationDialog({
   }
 
   return (
-    <dialog ref={dialogRef} onClose={onClose}>
+    <dialog ref={dialogRef} onClose={onClose} className="location-dialog">
       <form onSubmit={handleSubmit}>
         <h3>Atualizar localização — {vehicle.license_plate}</h3>
 
