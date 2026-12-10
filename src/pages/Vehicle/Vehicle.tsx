@@ -4,6 +4,7 @@ import { api } from "../../service/api"
 import Header from "../../components/header"
 import Footer from "../../components/Footer"
 import { Link } from "react-router-dom"
+import './Vehicle.css'
 
 function Vehicles() {
 
@@ -39,16 +40,24 @@ function Vehicles() {
             <Header title="Fleet Delivery"/>
 
             <main className="vehicle-container">
-                <h2>Veículos</h2>
-                <Link to="/vehicle/create">Cadastrar novo veículo</Link>
-                
+                <div className="vehicle-header">
+                    <h2>Veículos</h2>
+                    <Link to="/vehicle/create">Cadastrar novo veículo</Link>
+                </div>
+                                
                 {vehicles.length === 0 ? (
                     <p>Nenhum veículo cadastrado.</p>
                 ): (
                     <ul>
                         {vehicles.map(vehicle => (
                             <li key={vehicle.id}>
-                                Modelo: {vehicle.model} - Capacidade: {vehicle.capacityKG} - status: {vehicle.status} - Placa: {vehicle.license_plate} - Localização: {vehicle.coordenate.join(", ")}
+                                <div className="vehicle-info">
+                                    <p><strong>Placa:</strong> {vehicle.license_plate}</p>
+                                    <p><strong>Modelo:</strong> {vehicle.model}</p>
+                                    <p><strong>Capacidade:</strong> {vehicle.capacityKG} kg</p>
+                                    <p><strong>Localização:</strong> {vehicle.coordenate?.join(", ")}</p>
+                                    <p><strong>Status:</strong> {vehicle.status}</p>
+                                </div>
                             </li>
                         ))}
                     </ul>
