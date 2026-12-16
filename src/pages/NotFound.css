@@ -1,0 +1,83 @@
+.not-found-container {
+  flex: 1;
+  width: 100%;
+  max-width: 640px;
+  margin: 2.5rem auto;
+  padding: 0 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.not-found-card {
+  width: 100%;
+  background-color: #ffffff;
+  padding: 2.5rem 2rem;
+  border-radius: 14px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.07);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1rem;
+}
+
+.not-found-badge {
+  background-color: #fee2e2;
+  color: #b91c1c;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 0.35rem 0.85rem;
+  border-radius: 999px;
+}
+
+.not-found-card h1 {
+  font-size: 1.75rem;
+  color: #0f172a;
+}
+
+.not-found-card p {
+  font-size: 0.98rem;
+  line-height: 1.6;
+  color: #475569;
+  max-width: 460px;
+}
+
+.not-found-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.85rem;
+  margin-top: 0.5rem;
+}
+
+.not-found-actions a {
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 0.7rem 1.3rem;
+  border-radius: 8px;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+.not-found-actions .btn-primary {
+  background-color: #0284c7;
+  color: #ffffff;
+}
+
+.not-found-actions .btn-primary:hover {
+  background-color: #0369a1;
+}
+
+.not-found-actions .btn-secondary {
+  background-color: #f1f5f9;
+  color: #334155;
+  border: 1px solid #cbd5e1;
+}
+
+.not-found-actions .btn-secondary:hover {
+  background-color: #e2e8f0;
+}
