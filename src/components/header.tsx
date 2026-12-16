@@ -10,7 +10,7 @@ function Header(props: Props) {
                     <h1>{props.title}</h1>
                 </div>
                 <nav>
-                    <Link to="/">Entregas</Link>
+                    <Link to="/deliveries">Entregas</Link>
                     <Link to="/vehicle">Veículos</Link>
                 </nav>   
             </header>  
