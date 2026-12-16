@@ -6,6 +6,7 @@ import type { Vehicle } from "../../types/Vehicle";
 import { api } from "../../service/api";
 import Header from "../../components/header";
 import Footer from "../../components/Footer";
+import Loading from "../../components/Loading";
 import "./DeliveryDetails.css";
 
 async function fetchDeliveryAndVehicles(id: string) {
@@ -121,8 +122,6 @@ function DeliveryDetails() {
     }
   }
 
-  if (loading) return <p>Carregando entrega...</p>;
-
   const allocatedVehicle = vehicles.find((v) => v.id === delivery?.vehicleId);
   const availableVehicles = vehicles.filter(
     (v) => v.status === "disponivel"
@@ -131,6 +130,10 @@ function DeliveryDetails() {
   return (
     <>
       <Header/>
+
+      {loading ? (
+        <Loading message="Carregando entregas..." />
+      ) : (
 
       <main className="delivery-details-container">
         <div className="delivery-details-header">
@@ -232,6 +235,8 @@ function DeliveryDetails() {
           </section>
         )}
       </main>
+
+      )}
 
       <Footer />
     </>

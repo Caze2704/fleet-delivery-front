@@ -6,6 +6,7 @@ import { api } from "../../service/api";
 import axios from "axios";
 import './VehicleForm.css'
 import Header from "../../components/header";
+import Loading from "../../components/Loading";
 
 const initialFormState = {
     license_plate: "",
@@ -69,7 +70,11 @@ function VehicleForm(props: Props) {
 
     return (
         <>
-        <Header title="Fleet Delivery"/>
+        <Header/>
+
+        {loading ? (
+        <Loading message="Carregando entregas..." />
+        ) : (
             
         <main className="vehicle-form-section">
 
@@ -123,6 +128,8 @@ function VehicleForm(props: Props) {
                 </form>
             </section>
         </main>
+
+        )}
 
         <Footer />
         </>

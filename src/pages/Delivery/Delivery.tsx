@@ -4,6 +4,7 @@ import type { Delivery } from "../../types/Delivery"
 import { api } from "../../service/api";
 import { Link } from "react-router-dom";
 import Footer from "../../components/Footer";
+import Loading from "../../components/Loading";
 import './Delivery.css'
 
 function Deliveries() {
@@ -31,11 +32,13 @@ function Deliveries() {
         loadDeliveries()
     }, [])
 
-    if(loading) return <p>Carregando...</p>
-
     return (
         <>
             <Header/>
+
+            {loading ? (
+            <Loading message="Carregando entregas..." />
+            ) : (
 
             <main className="delivery-container">
                 <div className="delivery-header">
@@ -58,6 +61,8 @@ function Deliveries() {
                     </ul>
                 )}
             </main>
+
+            )}
 
             <Footer />
         </>
