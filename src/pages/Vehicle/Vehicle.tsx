@@ -47,7 +47,7 @@ function Vehicles() {
 
   return (
     <>
-      <Header title="Fleet Delivery" />
+      <Header/>
 
       <main className="vehicle-container">
         <div className="vehicle-header">

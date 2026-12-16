@@ -1,47 +1,186 @@
 .home-container {
   width: 100%;
-  max-width: 900px;
-  margin: 2rem auto;
+  max-width: 1100px;
+  margin: 2.5rem auto;
   padding: 0 1.5rem;
-}
-
-.home-container h2 {
-  font-size: 1.35rem;
-  color: #0f172a;
-  margin-bottom: 1.25rem;
-}
-
-.home-container ul {
-  list-style: none;
   display: flex;
   flex-direction: column;
-  gap: 0.9rem;
+  gap: 2.5rem;
 }
 
-.home-container li {
+/* Bloco de apresentação (Hero) */
+.hero-section {
   background-color: #ffffff;
-  padding: 1.1rem 1.5rem;
-  border-radius: 10px;
+  padding: 2.5rem;
+  border-radius: 14px;
   border: 1px solid #e2e8f0;
-  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.07);
   display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
+  flex-direction: column;
+  align-items: flex-start;
   gap: 1rem;
 }
 
-.home-container li a {
-  text-decoration: none;
-  background-color: #0284c7;
-  color: #ffffff;
-  font-size: 0.875rem;
-  font-weight: 600;
-  padding: 0.5rem 1rem;
-  border-radius: 6px;
-  transition: background-color 0.2s;
+.hero-badge {
+  background-color: #e0f2fe;
+  color: #0369a1;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
 }
 
-.home-container li a:hover {
+.hero-section h1 {
+  font-size: 1.9rem;
+  line-height: 1.25;
+  color: #0f172a;
+  max-width: 680px;
+}
+
+.hero-section p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #475569;
+  max-width: 720px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  margin-top: 0.5rem;
+}
+
+.hero-actions a {
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 0.7rem 1.3rem;
+  border-radius: 8px;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+.hero-actions .btn-primary {
+  background-color: #0284c7;
+  color: #ffffff;
+}
+
+.hero-actions .btn-primary:hover {
   background-color: #0369a1;
 }
+
+.hero-actions .btn-secondary {
+  background-color: #f1f5f9;
+  color: #334155;
+  border: 1px solid #cbd5e1;
+}
+
+.hero-actions .btn-secondary:hover {
+  background-color: #e2e8f0;
+}
+
+/* Seção de indicadores */
+.metrics-section h2 {
+  font-size: 1.35rem;
+  color: #0f172a;
+  margin-bottom: 1.1rem;
+}
+
+.metrics-loading {
+  background-color: rgba(255, 255, 255, 0.8);
+  padding: 1.5rem;
+  border-radius: 10px;
+  color: #475569;
+  text-align: center;
+  border: 1px solid #cbd5e1;
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.25rem;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    translate: 0 16px;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
+.metric-card {
+  background-color: #ffffff;
+  padding: 1.5rem;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  border-top: 4px solid #0284c7;
+  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  transition: transform 0.2s, box-shadow 0.2s;
+  animation: fadeInUp 0.45s ease-out both;
+}
+
+.metric-card:nth-child(1) {
+  animation-delay: 0.05s;
+}
+
+.metric-card:nth-child(2) {
+  animation-delay: 0.15s;
+}
+
+.metric-card:nth-child(3) {
+  animation-delay: 0.25s;
+}
+
+.metric-card:nth-child(4) {
+  animation-delay: 0.35s;
+}
+
+.metric-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(15, 23, 42, 0.1);
+}
+
+.metric-label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #475569;
+}
+
+.metric-value {
+  font-size: 2.15rem;
+  font-weight: 700;
+  color: #0f172a;
+  line-height: 1.1;
+}
+
+.metric-sub {
+  font-size: 0.82rem;
+  color: #64748b;
+}
+
+/* Cores por status */
+.metric-total {
+  border-top-color: #334155;
+}
+
+.metric-waiting {
+  border-top-color: #d97706;
+}
+
+.metric-transit {
+  border-top-color: #0284c7;
+}
+
+.metric-completed {
+  border-top-color: #16a34a;
+}
+

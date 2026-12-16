@@ -1,0 +1,138 @@
+.delivery-container {
+  flex: 1;
+  width: 100%;
+  max-width: 900px;
+  margin: 2.5rem auto;
+  padding: 0 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 1.75rem;
+}
+
+.delivery-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.delivery-header h2 {
+  font-size: 1.6rem;
+  color: #0f172a;
+}
+
+.delivery-header a {
+  text-decoration: none;
+  background-color: #0284c7;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 0.9rem;
+  padding: 0.6rem 1.1rem;
+  border-radius: 8px;
+  transition: background-color 0.2s;
+}
+
+.delivery-header a:hover {
+  background-color: #0369a1;
+}
+
+/* Mensagem quando não há entregas cadastradas */
+.delivery-container > p {
+  background-color: rgba(255, 255, 255, 0.85);
+  color: #475569;
+  padding: 1.5rem;
+  border-radius: 12px;
+  border: 1px solid #cbd5e1;
+  text-align: center;
+  font-size: 0.95rem;
+}
+
+/* Lista de entregas */
+.delivery-container ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    translate: 0 16px;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
+.delivery-container li {
+  background-color: #ffffff;
+  padding: 1.15rem 1.5rem;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  font-size: 0.95rem;
+  color: #1e293b;
+  animation: fadeInUp 0.4s ease-out both;
+}
+
+.delivery-container li:nth-child(1) {
+  animation-delay: 0.05s;
+}
+
+.delivery-container li:nth-child(2) {
+  animation-delay: 0.1s;
+}
+
+.delivery-container li:nth-child(3) {
+  animation-delay: 0.15s;
+}
+
+.delivery-container li:nth-child(4) {
+  animation-delay: 0.2s;
+}
+
+.delivery-container li:nth-child(5) {
+  animation-delay: 0.25s;
+}
+
+.delivery-container li:nth-child(n + 6) {
+  animation-delay: 0.3s;
+}
+
+.delivery-container li a {
+  text-decoration: none;
+  background-color: #0284c7;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 0.875rem;
+  padding: 0.6rem 1.1rem;
+  border-radius: 8px;
+  white-space: nowrap;
+  transition: background-color 0.2s;
+}
+
+.delivery-container li a:hover {
+  background-color: #0369a1;
+}
+
+@media (max-width: 600px) {
+  .delivery-container li {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .delivery-container li a {
+    width: 100%;
+    text-align: center;
+  }
+}
