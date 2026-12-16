@@ -78,7 +78,7 @@ function DeliveryForm(props: Props) {
 
   return (
     <>
-      <Header title="Fleet Delivery" />
+      <Header/>
 
       <section className="delivery-form-section">
         <form onSubmit={handleSubmit}>

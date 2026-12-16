@@ -45,7 +45,7 @@ function Home() {
 
   return (
     <>
-      <Header title="Fleet Delivery" />
+      <Header/>
 
       <main className="home-container">
         <section className="hero-section">

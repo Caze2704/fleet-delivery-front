@@ -34,3 +34,38 @@ header a:hover {
   background-color: #e0f2fe;
   color: #0284c7;
 }
+
+/* Garante que o título mantenha o tamanho e não estique o header */
+.header-title {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  padding: 0;
+  background-color: transparent;
+}
+
+.header-title:hover {
+  background-color: transparent;
+  opacity: 0.85;
+}
+
+.header-title h1 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: #0284c7;
+}
+
+/* Troque "header a" por "header nav a" para o hover ficar só nos links da direita */
+header nav a {
+  text-decoration: none;
+  color: #334155;
+  font-weight: 500;
+  padding: 0.5rem 0.9rem;
+  border-radius: 8px;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+header nav a:hover {
+  background-color: #e0f2fe;
+  color: #0369a1;
+}

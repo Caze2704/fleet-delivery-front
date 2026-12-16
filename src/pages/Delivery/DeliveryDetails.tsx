@@ -130,7 +130,7 @@ function DeliveryDetails() {
 
   return (
     <>
-      <Header title="Fleet Delivery" />
+      <Header/>
 
       <main className="delivery-details-container">
         <div className="delivery-details-header">

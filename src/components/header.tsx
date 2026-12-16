@@ -1,16 +1,17 @@
-import type { Props } from "../types/Props"
 import { Link } from "react-router-dom"
 import "./header.css"
 
-function Header(props: Props) {
+function Header() {
     return (
         <>
             <header>
                 <div>
-                    <h1>{props.title}</h1>
+                    <Link to='/' className="header-title">
+                        <h1 id="title">Fleet Delivery</h1>
+                    </Link>
                 </div>
                 <nav>
-                    <Link to="/deliveries">Entregas</Link>
+                    <Link to="/delivery">Entregas</Link>
                     <Link to="/vehicle">Veículos</Link>
                 </nav>   
             </header>  
