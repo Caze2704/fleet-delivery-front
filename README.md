@@ -49,3 +49,53 @@ fleet-delivery-front/
 ├── index.html
 ├── package.json
 └── tsconfig.json
+```
+
+---
+
+## 🚀 Como Executar o Projeto
+
+### Pré-requisitos
+
+- [Node.js](https://nodejs.org/) instalado (versão 18 ou superior recomendada)
+- O back-end **[fleet-delivery-API](https://github.com/Caze2704/fleet-delivery-API)** rodando localmente
+
+### Passo a passo
+
+1. **Clone o repositório:**
+   ```bash
+   git clone https://github.com/Caze2704/fleet-delivery-front.git
+   ```
+
+2. **Acesse a pasta do projeto:**
+   ```bash
+   cd fleet-delivery-front
+   ```
+
+3. **Instale as dependências:**
+   ```bash
+   npm install
+   ```
+
+4. **Verifique a URL da API:**
+   Confira em `src/service/api.ts` se o `baseURL` aponta para a porta onde a `fleet-delivery-API` está em execução.
+
+5. **Inicie o servidor de desenvolvimento:**
+   ```bash
+   npm run dev
+   ```
+
+6. **Acesse no navegador:**
+   Abra `http://localhost:5173`.
+
+---
+
+## 🔗 Repositório Relacionado
+
+- **Back-end:** [Caze2704/fleet-delivery-API](https://github.com/Caze2704/fleet-delivery-API)
+
+---
+
+## 👨‍💻 Autor
+
+Desenvolvido por **Eduardo Henrique Duarte Galvão** — [@Caze2704](https://github.com/Caze2704)
