@@ -59,7 +59,7 @@ function Home() {
           </p>
 
           <div className="hero-actions">
-            <Link to="/deliveries" className="btn-primary">
+            <Link to="/delivery" className="btn-primary">
               Ver todas as entregas
             </Link>
             <Link to="/delivery/create" className="btn-secondary">
