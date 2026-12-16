@@ -46,7 +46,7 @@ function Home() {
                         {deliveries.map(delivery => (
                             <li key={delivery.id}>
                                 Destino: {delivery.destination[0]}, {delivery.destination[1]} - status: {delivery.status} <br></br>
-                                <Link to={delivery.id}>Acessar entrega</Link>
+                                <Link to={`/delivery/${delivery.id}`}>Acessar entrega</Link>
                             </li>
                         ))}
                     </ul>
