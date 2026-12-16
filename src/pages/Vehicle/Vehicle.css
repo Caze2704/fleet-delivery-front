@@ -1,0 +1,102 @@
+.vehicle-container {
+  width: 100%;
+  max-width: 1150px;
+  margin: 2.5rem auto;
+  padding: 0 1.5rem;
+}
+
+.vehicle-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.75rem;
+}
+
+.vehicle-container h2 {
+  font-size: 1.6rem;
+  color: #0f172a;
+}
+
+.vehicle-header a {
+  text-decoration: none;
+  background-color: #0284c7;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 0.9rem;
+  padding: 0.6rem 1.1rem;
+  border-radius: 8px;
+  transition: background-color 0.2s;
+}
+
+.vehicle-header a:hover {
+  background-color: #0369a1;
+}
+
+.vehicle-container > p {
+  background-color: rgba(255, 255, 255, 0.8);
+  padding: 1.5rem;
+  border-radius: 10px;
+  color: #475569;
+  text-align: center;
+  border: 1px solid #cbd5e1;
+}
+
+/* Grid de caixas maiores para os veículos */
+.vehicle-container ul {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 1.5rem;
+}
+
+.vehicle-container li {
+  background-color: #ffffff;
+  padding: 1.5rem;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.07);
+  min-height: 220px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.25rem;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.vehicle-container li:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(15, 23, 42, 0.11);
+}
+
+/* Bloco interno com as linhas de informação */
+.vehicle-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  color: #334155;
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
+.vehicle-info strong {
+  color: #0f172a;
+}
+
+.vehicle-container li button {
+  width: 100%;
+  padding: 0.65rem 1rem;
+  border: none;
+  border-radius: 8px;
+  background-color: #0284c7;
+  color: #ffffff;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.vehicle-container li button:hover {
+  background-color: #0369a1;
+}
