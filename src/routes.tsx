@@ -5,6 +5,7 @@ import Vehicles from "./pages/Vehicle/Vehicle";
 import DeliveryDetails from "./pages/Delivery/DeliveryDetails";
 import DeliveryForm from "./pages/Delivery/DeliveryForm";
 import Deliveries from "./pages/Delivery/Delivery";
+import NotFound from "./pages/NotFound";
 
 function Router() {
     return (
@@ -17,6 +18,7 @@ function Router() {
                     <Route path="/delivery" element={<Deliveries />}/>
                     <Route path="/delivery/:id" element={<DeliveryDetails />}/>
                     <Route path="/delivery/create" element={<DeliveryForm />}/>
+                    <Route path="*" element={<NotFound />}/>
                 </Routes>
             </BrowserRouter>
         </>
