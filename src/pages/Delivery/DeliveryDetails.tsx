@@ -5,7 +5,7 @@ import type { Delivery } from "../../types/Delivery";
 import { api } from "../../service/api";
 import Header from "../../components/header";
 import Footer from "../../components/Footer";
-
+import './DeliveryDetails.css'
 
 async function fetchDeliveryById(id: string): Promise<Delivery | null> {
   const response = await api.get<Delivery[] | { deliveries: Delivery[] }>("/deliveries");

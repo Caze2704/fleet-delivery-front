@@ -1,0 +1,137 @@
+.delivery-details-container {
+  width: 100%;
+  max-width: 720px;
+  margin: 2.5rem auto;
+  padding: 0 1.5rem;
+}
+
+.delivery-details-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.delivery-details-header h2 {
+  font-size: 1.55rem;
+  color: #0f172a;
+}
+
+.delivery-details-header a {
+  text-decoration: none;
+  color: #0284c7;
+  font-weight: 600;
+  font-size: 0.9rem;
+  padding: 0.5rem 0.9rem;
+  border-radius: 8px;
+  background-color: rgba(255, 255, 255, 0.75);
+  border: 1px solid #cbd5e1;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.delivery-details-header a:hover {
+  background-color: #ffffff;
+  color: #0369a1;
+}
+
+.delivery-card {
+  background-color: #ffffff;
+  padding: 2rem;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.delivery-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  font-size: 1rem;
+  color: #334155;
+}
+
+.delivery-info strong {
+  color: #0f172a;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  background-color: #e0f2fe;
+  color: #0369a1;
+}
+
+.status-entregue {
+  background-color: #dcfce7;
+  color: #15803d;
+}
+
+.status-cancelada {
+  background-color: #fee2e2;
+  color: #b91c1c;
+}
+
+.delivery-card p[role="alert"] {
+  background-color: #fee2e2;
+  color: #b91c1c;
+  padding: 0.75rem 0.9rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.delivery-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid #f1f5f9;
+}
+
+.delivery-actions button {
+  padding: 0.7rem 1.25rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #ffffff;
+  cursor: pointer;
+  transition: background-color 0.2s, opacity 0.2s;
+}
+
+.delivery-actions button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn-start {
+  background-color: #0284c7;
+}
+
+.btn-start:hover:not(:disabled) {
+  background-color: #0369a1;
+}
+
+.btn-complete {
+  background-color: #16a34a;
+}
+
+.btn-complete:hover:not(:disabled) {
+  background-color: #15803d;
+}
+
+.btn-cancel {
+  background-color: #dc2626;
+}
+
+.btn-cancel:hover:not(:disabled) {
+  background-color: #b91c1c;
+}
