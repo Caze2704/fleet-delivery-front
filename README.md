@@ -17,6 +17,7 @@ Este projeto consome a API REST desenvolvida em [`fleet-delivery-API`](https://g
   - Visualização da frota em cards com placa, modelo, capacidade de carga (kg), coordenadas atuais e status.
   - Cadastro de novos veículos (`/vehicle/create`).
   - Atualização rápida das coordenadas do veículo por meio de modal dedicado.
+- **Experiência de Navegação:** Feedback visual de carregamento (`Loading`) durante chamadas assíncronas e página personalizada de erro `404` para rotas inválidas.
 
 ---
 
@@ -27,7 +28,7 @@ Este projeto consome a API REST desenvolvida em [`fleet-delivery-API`](https://g
 - **[Vite](https://vitejs.dev/)** — Bundler e servidor de desenvolvimento
 - **[React Router DOM](https://reactrouter.com/)** — Roteamento dinâmico entre páginas
 - **[Axios](https://axios-http.com/)** — Comunicação HTTP com o back-end
-- **CSS3** — Estilização responsiva modularizada por componente e página
+- **CSS3** — Estilização responsiva e animações modularizadas por componente e página
 
 ---
 
@@ -37,11 +38,12 @@ Este projeto consome a API REST desenvolvida em [`fleet-delivery-API`](https://g
 fleet-delivery-front/
 ├── public/
 ├── src/
-│   ├── components/       # Cabeçalho (Header) e rodapé (Footer)
+│   ├── components/       # Cabeçalho (Header), rodapé (Footer) e spinner (Loading)
 │   ├── pages/
 │   │   ├── Delivery/     # Listagem, formulário de criação e detalhes da entrega
 │   │   ├── Vehicle/      # Listagem, formulário de veículo e modal de localização
-│   │   └── Home.tsx      # Dashboard com apresentação e indicadores
+│   │   ├── Home.tsx      # Dashboard com apresentação e indicadores
+│   │   └── NotFound.tsx  # Página 404 para rotas não encontradas
 │   ├── service/          # Configuração da instância do Axios (api.ts)
 │   ├── types/            # Interfaces e DTOs (Delivery, Vehicle, Coordinate, Props)
 │   ├── main.tsx          # Ponto de entrada da aplicação
@@ -64,7 +66,7 @@ fleet-delivery-front/
 
 1. **Clone o repositório:**
    ```bash
-   git clone https://github.com/Caze2704/fleet-delivery-front.git
+   git clone [https://github.com/Caze2704/fleet-delivery-front.git](https://github.com/Caze2704/fleet-delivery-front.git)
    ```
 
 2. **Acesse a pasta do projeto:**
