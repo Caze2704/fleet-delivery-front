@@ -39,6 +39,7 @@ function Home() {
 
             <main className="home-container">
                 <h2>Entregas</h2>
+                <Link to="/delivery/create">Cadastrar nova entrega</Link>
                 {deliveries.length === 0 ? (
                     <p>Nenhuma entrega cadastrada.</p>
                 ): (
