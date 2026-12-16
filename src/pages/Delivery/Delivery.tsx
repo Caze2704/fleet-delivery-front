@@ -37,21 +37,24 @@ function Deliveries() {
         <>
             <Header/>
 
-            <main className="home-container">
-                <div className="home-header">
+            <main className="delivery-container">
+                <div className="delivery-header">
                     <h2>Entregas</h2>
                     <Link to="/delivery/create">Cadastrar nova entrega</Link>
                 </div>
+
                 {deliveries.length === 0 ? (
                     <p>Nenhuma entrega cadastrada.</p>
-                ): (
+                ) : (
                     <ul>
-                        {deliveries.map(delivery => (
-                            <li key={delivery.id}>
-                                Destino: {delivery.destination[0]}, {delivery.destination[1]} - status: {delivery.status} <br></br>
-                                <Link to={`/delivery/${delivery.id}`}>Acessar entrega</Link>
-                            </li>
-                        ))}
+                    {deliveries.map((delivery) => (
+                        <li key={delivery.id}>
+                        <span>
+                            <strong>Destino:</strong> {delivery.destination[0]}, {delivery.destination[1]} - <strong>status:</strong> {delivery.status}
+                        </span>
+                        <Link to={`/delivery/${delivery.id}`}>Acessar entrega</Link>
+                        </li>
+                    ))}
                     </ul>
                 )}
             </main>

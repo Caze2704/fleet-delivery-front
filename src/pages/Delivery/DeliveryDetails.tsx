@@ -135,7 +135,7 @@ function DeliveryDetails() {
       <main className="delivery-details-container">
         <div className="delivery-details-header">
           <h2>Detalhes da Entrega</h2>
-          <Link to="/">Voltar para entregas</Link>
+          <Link to="/delivery">Voltar para entregas</Link>
         </div>
 
         {!delivery ? (
