@@ -5,6 +5,8 @@ import type { CreateDeliveryDTO } from "../../types/Delivery";
 import { api } from "../../service/api";
 import Header from "../../components/header";
 import Footer from "../../components/Footer";
+import { Link } from "react-router-dom";
+import './DeliveryForm.css'
 
 const initialFormState = {
   description: "",
@@ -146,6 +148,7 @@ function DeliveryForm(props: Props) {
             <button type="submit" disabled={loading}>
               {loading ? "Cadastrando..." : "Cadastrar"}
             </button>
+            <Link to='/'>Voltar</Link>
           </fieldset>
         </form>
       </section>
